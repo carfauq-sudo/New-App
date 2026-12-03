@@ -8,7 +8,7 @@ void main() {
   testWidgets('home page shows the vehicle and the computed Oil tile', (
     tester,
   ) async {
-    await tester.pumpWidget(const MaintenanceGoApp());
+    await tester.pumpWidget(const VehicleMaintenanceTrackerApp());
 
     // The reference data (oil interval) loads in the background, like it does
     // in the real app. Give it real time to finish, then redraw. Until it

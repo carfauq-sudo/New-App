@@ -1,4 +1,4 @@
-# MaintenanceGO — Project Context
+# Vehicle Maintenance Tracker — Project Context
 
 This file gives Claude Code the full background on this project so it doesn't
 need to be re-explained each session. Read this in full before making changes.

@@ -12,7 +12,7 @@ import 'app_state.dart';
 import 'data/vehicle_reference.dart';
 
 void main() {
-  runApp(const MaintenanceGoApp());
+  runApp(const VehicleMaintenanceTrackerApp());
 }
 
 // ---- Color tokens ----
@@ -26,13 +26,13 @@ class AppColors {
   static const accent = Color(0xFFE8A33D); // dashboard warning-light amber
 }
 
-class MaintenanceGoApp extends StatelessWidget {
-  const MaintenanceGoApp({super.key});
+class VehicleMaintenanceTrackerApp extends StatelessWidget {
+  const VehicleMaintenanceTrackerApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'MaintenanceGO',
+      title: 'Vehicle Maintenance Tracker',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,
